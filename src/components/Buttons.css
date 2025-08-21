@@ -1,0 +1,10 @@
+.btn{
+    width: auto;
+    border-radius: 5px;
+    
+    
+}
+.btn:hover{
+    background-color: rgb(84, 189, 124);
+    scale:4px;
+}
